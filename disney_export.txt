@@ -1,0 +1,15 @@
+Disneyland Export Summary
+==============================
+
+Branch: Disneyland_California
+  TotalReviews: 19406
+  AverageRating: 4.41
+
+Branch: Disneyland_HongKong
+  TotalReviews: 9617
+  AverageRating: 4.2
+
+Branch: Disneyland_Paris
+  TotalReviews: 13629
+  AverageRating: 3.96
+
